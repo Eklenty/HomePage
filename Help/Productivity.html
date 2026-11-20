@@ -630,6 +630,113 @@
                 </div>
             </div>
 
+            <!-- Tool: 3D Section -->
+            <div class="tool-section">
+                <div class="tool-content-wrapper">
+                    <div class="tool-header">
+                        <div class="tool-title">3D Section</div>
+                    </div>
+                    <div class="tool-description">3D Section switches between a 3D view and a section or plan of the
+                        same part of the model. From a 3D view it creates a section the size of the section box. From a
+                        section, elevation or plan it opens a 3D view whose section box shows exactly what that view
+                        shows.</div>
+
+                    <div class="steps-group">
+                        <h3>Using 3D Section:</h3>
+                        <ul class="steps-list">
+                            <li>Open a 3D view, a section, an elevation or a plan view.</li>
+                            <li>Start 3D Section. The new view opens, zoomed to fit.</li>
+                        </ul>
+                    </div>
+
+                    <div class="steps-group">
+                        <h3>From a 3D view:</h3>
+                        <ul class="steps-list">
+                            <li>The section has the width, height and depth of the 3D view's section box. Without a
+                                section box, the extents of the visible elements are used.</li>
+                            <li>The section looks the way the camera looks, square onto the side of the section box
+                                that is closest to the camera direction. It cuts at the near side of the box and its far
+                                clip is the opposite side.</li>
+                            <li>The section has no view template. It gets the settings of the 3D view: scale, detail
+                                level, visual style, discipline, phase, visibility/graphics of categories, filters and
+                                worksets, and elements hidden in the 3D view.</li>
+                            <li>Levels are always shown in the section, even if the 3D view hides them.</li>
+                            <li>The section is named <b>EklentySection_&lt;user name&gt; 001</b>, with the next free
+                                number.</li>
+                        </ul>
+                    </div>
+
+                    <div class="steps-group">
+                        <h3>From a section or elevation:</h3>
+                        <ul class="steps-list">
+                            <li>The section box covers the crop region and reaches from the cut plane to the far clip
+                                offset.</li>
+                            <li>Without a crop region or far clipping, the extents of the visible elements are used for
+                                that side.</li>
+                            <li>The camera looks square onto the section, from the same side.</li>
+                        </ul>
+                    </div>
+
+                    <div class="steps-group">
+                        <h3>From a plan view:</h3>
+                        <ul class="steps-list">
+                            <li>The section box covers the crop region. Without a crop region it covers the part of the
+                                plan visible in the window, or the extents of the visible elements (see Settings).</li>
+                            <li>Its height comes from the view range, from the view depth up to the top of the range.
+                                If one side of the view range is unlimited, the visible elements are used for that
+                                side.</li>
+                            <li>The camera looks straight down onto the plan (up onto a ceiling plan).</li>
+                        </ul>
+                    </div>
+
+                    <div class="steps-group">
+                        <h3>Settings (Shift+Click):</h3>
+                        <ul class="steps-list">
+                            <li><b>New 3D view with the settings of the default 3D view</b> (default): a copy of your
+                                default 3D view ({3D}, or {3D - user name} in a workshared model), including its view
+                                template. The default 3D view itself stays as it is.</li>
+                            <li><b>New 3D view with the settings of the section or plan</b>: a 3D view without a view
+                                template, with the same visibility settings as the view you started from.</li>
+                            <li><b>Change the section box of the default 3D view</b>: no new view; only the section box
+                                and the camera of your default 3D view change.</li>
+                            <li><b>Plan without crop region</b>: use the <b>visible part of the window</b> (default) or
+                                the <b>extents of the visible elements</b>.</li>
+                            <li>The settings are remembered for later sessions.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tip-section">
+                        <div class="tip-content">
+                            <h3>💡 Tip</h3>
+                            <ul>
+                                <li>If nothing is selected when you start the tool, the 3D view opens with its section
+                                    box selected, so you can drag its grips right away.</li>
+                                <li>Elements hidden with Temporary Hide/Isolate in the view you started from are
+                                    temporarily hidden in the new view too.</li>
+                                <li>Scope boxes are switched off in the 3D view.</li>
+                                <li>New 3D views are named <b>Eklenty3D_&lt;user name&gt; 001</b>, with the next free
+                                    number.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="note-section" style="margin-top: 25px;">
+                        <div class="note-content">
+                            <h3>⚠️ Note</h3>
+                            <ul>
+                                <li>When the box comes from the visible elements, elements far away from the rest are
+                                    ignored and no side of the box is longer than 1000 m.</li>
+                                <li>If the window shows more than 1000 m of the plan, the visible elements are used
+                                    instead.</li>
+                                <li>If the default 3D view has a view template that controls visibility, scope boxes
+                                    stay as the template sets them.</li>
+                                <li>A locked 3D view keeps its camera.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </div>
     <footer class="eky-legal-footer" style="max-width:900px;margin:24px auto 0;padding:12px 0;text-align:center;white-space:normal;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;font-size:0.85rem;line-height:1.6;color:#5a6478;"><a href="https://www.eklenty.com/Impressum" style="color:inherit;">Impressum</a> &nbsp;&middot;&nbsp; <a href="https://www.eklenty.com/Privacy" style="color:inherit;">Privacy / Datenschutz</a></footer>
