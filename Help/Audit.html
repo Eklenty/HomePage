@@ -441,8 +441,13 @@
                         <ul class="steps-list">
                             <li>On the Eklenty panel, open <b>Settings</b> and click <b>WarnTrace</b>.</li>
                             <li>Set <b>WarnTrace</b> to <b>On</b> and click <b>Save</b>. The WarnTrace window opens.</li>
-                            <li>From now on, the WarnTrace window opens next to every Revit warning or error that names
-                                elements, and lists them while Revit's message is still on screen.</li>
+                            <li>From now on, a small round button with the Eklenty logo appears next to every Revit
+                                warning or error that names elements. Its badge shows how many messages were caught.
+                                Click it to open the WarnTrace window, which lists the elements while Revit's message is
+                                still on screen.</li>
+                            <li>The button follows the message when you move it and disappears when the message is
+                                closed. If the WarnTrace window is already open, no button appears: the new messages are
+                                added to the list directly.</li>
                             <li>The setting is remembered for later sessions. WarnTrace is off by default.</li>
                         </ul>
                     </div>
@@ -470,7 +475,8 @@
                             <li><b>Refresh</b> checks the listed elements again. <b>Clear</b> removes the caught messages from the list.</li>
                             <li>The pin keeps the window on top. The power button next to it switches WarnTrace off and
                                 closes the window; it stays off until you switch it on again under Settings &gt;
-                                WarnTrace. The X only closes the window; it opens again at the next message.</li>
+                                WarnTrace. The X only closes the window; the Eklenty button appears again at the next
+                                message.</li>
                         </ul>
                     </div>
 
@@ -523,6 +529,8 @@
                                 <li>Only elements of the active document can be selected or shown; switch back to its
                                     window first.</li>
                                 <li>WarnTrace only reads Revit's messages; it never answers or changes them.</li>
+                                <li>If Revit shows a warning without opening a new message window, the Eklenty button
+                                    appears in the lower right of the Revit window for about 20 seconds instead.</li>
                             </ul>
                         </div>
                     </div>
