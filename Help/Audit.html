@@ -437,18 +437,18 @@
                         and off under <b>Settings &gt; WarnTrace</b> on the Eklenty panel.</div>
 
                     <div class="steps-group">
-                        <h3>Switching WarnTrace on:</h3>
+                        <h3>How it works:</h3>
                         <ul class="steps-list">
-                            <li>On the Eklenty panel, open <b>Settings</b> and click <b>WarnTrace</b>.</li>
-                            <li>Set <b>WarnTrace</b> to <b>On</b> and click <b>Save</b>. The WarnTrace window opens.</li>
-                            <li>From now on, a small round button with the Eklenty logo appears next to every Revit
-                                warning or error that names elements. Its badge shows how many messages were caught.
-                                Click it to open the WarnTrace window, which lists the elements while Revit's message is
+                            <li>WarnTrace is on by default. Whenever Revit shows a warning or an error, a small
+                                <b>WarnTrace</b> button with the Eklenty logo appears next to the message. Its badge
+                                shows how many messages were caught.</li>
+                            <li>Click it to open the WarnTrace window, which lists the elements while Revit's message is
                                 still on screen.</li>
                             <li>The button follows the message when you move it and disappears when the message is
                                 closed. If the WarnTrace window is already open, no button appears: the new messages are
                                 added to the list directly.</li>
-                            <li>The setting is remembered for later sessions. WarnTrace is off by default.</li>
+                            <li>Messages that name no elements, such as some "Elements will be deleted" warnings, are
+                                listed too, for the record.</li>
                         </ul>
                     </div>
 
@@ -457,51 +457,56 @@
                         <ul class="steps-list">
                             <li>Each row is one message: its type (warning or error), the message text with the action
                                 that caused it and the time, and its elements as <b>Element A</b> and <b>Element B</b>,
-                                each with its ID, category, family and type. A badge such as <b>+2</b> means the message
-                                names more elements; point at it to see their IDs.</li>
+                                each with its ID, category, family and type. View-based elements also show the view they
+                                belong to. A badge such as <b>+2</b> means the message names more elements; point at it
+                                to see their IDs.</li>
                             <li>If the same message on the same elements comes back, it moves to the top with a count
                                 (for example <b>×3</b>) instead of being listed again.</li>
                             <li>Click an <b>ID</b> to select only that element.</li>
-                            <li>Click <b>Select</b> in a row to select its elements, or <b>3D</b> to show them. A
-                                double-click on a row does the same as 3D.</li>
+                            <li>Click <b>Select</b> in a row to select its elements. The green button shows them:
+                                <b>3D</b> for model elements, <b>View</b> when all elements belong to one view (tags,
+                                dimensions, detail lines…), which opens that view. It is greyed out when there is
+                                nothing to show. A double-click on a row does the same as the green button.</li>
                             <li>Highlight several rows (Ctrl+Click, Shift+Click) and click <b>Select</b> or <b>Show in
-                                3D</b> at the bottom, press Enter, or click Select or 3D in one of the highlighted rows:
+                                3D</b> at the bottom, press Enter, or click a button in one of the highlighted rows:
                                 the elements of all highlighted rows are selected or shown together, as in Clash
                                 Manager.</li>
                             <li>Filter the list with the search box (message, ID, category, family), by kind of message
                                 (each with its count), and by warnings or errors.</li>
                             <li><b>Ctrl+C</b> copies the IDs of the highlighted rows; right-click for more copy
                                 options. <b>Export CSV</b> saves the listed rows for Excel.</li>
-                            <li><b>Refresh</b> checks the listed elements again. <b>Clear</b> removes the caught messages from the list.</li>
-                            <li>The pin keeps the window on top. The power button next to it switches WarnTrace off and
-                                closes the window; it stays off until you switch it on again under Settings &gt;
-                                WarnTrace. The X only closes the window; the Eklenty button appears again at the next
-                                message.</li>
+                            <li><b>Refresh</b> checks the listed elements again. <b>Clear</b> removes the caught messages
+                                from the list.</li>
+                            <li>In the header: the pin keeps the window on top, the gear opens the WarnTrace settings,
+                                and the power button switches WarnTrace off after you confirm; it stays off until you
+                                switch it on again under Settings &gt; WarnTrace. The X closes the window; the WarnTrace
+                                button appears again at the next message.</li>
                         </ul>
                     </div>
 
                     <div class="steps-group">
-                        <h3>Showing elements in 3D:</h3>
+                        <h3>Showing elements:</h3>
                         <ul class="steps-list">
-                            <li>The elements are isolated temporarily, a section box is placed around them and they are
-                                selected and zoomed to.</li>
-                            <li>View-specific elements such as tags, dimensions or detail lines are shown in their own
-                                view instead.</li>
+                            <li><b>3D</b>: the model elements are isolated temporarily, a section box is placed around
+                                them and they are selected and zoomed to.</li>
+                            <li><b>View</b>: the view the elements belong to opens, and they are selected and zoomed
+                                to.</li>
                             <li>Elements without a 3D extent are only selected.</li>
                         </ul>
                     </div>
 
                     <div class="steps-group">
-                        <h3>Settings:</h3>
+                        <h3>Settings (Settings &gt; WarnTrace, or the gear in the window):</h3>
                         <ul class="steps-list">
-                            <li><b>WarnTrace</b>: <b>On</b> or <b>Off</b> (default).</li>
+                            <li><b>WarnTrace</b>: <b>On</b> (default) or <b>Off</b>.</li>
                             <li><b>Model warnings</b>: <b>On</b> also lists the warnings saved in the model (Manage &gt;
                                 Review Warnings), read when the window opens and on Refresh. A filter then lets you
                                 choose between caught messages and model warnings. Off by default.</li>
-                            <li><b>3D view for Show</b>: <b>Create a new 3D view</b> (default) uses your own view
-                                <b>EklentyWT_&lt;user name&gt;</b>, created the first time and reused after that.
-                                <b>Use the default 3D view</b> uses {3D}, or {3D - user name} in a workshared model; if
-                                there is none, your own WarnTrace view is used.</li>
+                            <li><b>3D view for Show</b>: <b>Use the default 3D view</b> (default) uses {3D}, or {3D -
+                                user name} in a workshared model; if there is none, your own WarnTrace view is used.
+                                <b>Create a new 3D view</b> uses your own view <b>EklentyWT_&lt;user name&gt;</b>,
+                                created the first time and reused after that.</li>
+                            <li>The settings are remembered for later sessions.</li>
                         </ul>
                     </div>
 
@@ -521,7 +526,7 @@
                         <div class="note-content">
                             <h3>⚠️ Note</h3>
                             <ul>
-                                <li>Select, 3D and the power button wait until Revit's message is closed: Revit allows
+                                <li>Select, 3D, View, the gear and the power button wait until Revit's message is closed: Revit allows
                                     no changes while its message is open. The status line shows "Waiting for Revit…"
                                     until then.</li>
                                 <li>If you cancel an error, Revit undoes the action, and the elements it created no
