@@ -680,8 +680,9 @@
                     <div class="steps-group">
                         <h3>From a plan view:</h3>
                         <ul class="steps-list">
-                            <li>The section box covers the crop region. Without a crop region it covers the part of the
-                                plan visible in the window, or the extents of the visible elements (see Settings).</li>
+                            <li>By default, the section box covers the part of the plan visible in the window, cut to
+                                the crop region if the plan has one. Alternatively it covers the crop region, or without
+                                one the extents of the visible elements (see Settings).</li>
                             <li>Its height comes from the view range, from the view depth up to the top of the range.
                                 If one side of the view range is unlimited, the visible elements are used for that
                                 side.</li>
@@ -699,8 +700,9 @@
                                 template, with the same visibility settings as the view you started from.</li>
                             <li><b>Change the section box of the default 3D view</b>: no new view; only the section box
                                 and the camera of your default 3D view change.</li>
-                            <li><b>Plan without crop region</b>: use the <b>visible part of the window</b> (default) or
-                                the <b>extents of the visible elements</b>.</li>
+                            <li><b>Box in plan views</b>: the <b>visible part of the window</b> (default), or the
+                                <b>crop region, or the extents of the visible elements</b> when the plan has no crop
+                                region.</li>
                             <li>The settings are remembered for later sessions.</li>
                         </ul>
                     </div>
@@ -726,8 +728,8 @@
                             <ul>
                                 <li>When the box comes from the visible elements, elements far away from the rest are
                                     ignored and no side of the box is longer than 1000 m.</li>
-                                <li>If the window shows more than 1000 m of the plan, the visible elements are used
-                                    instead.</li>
+                                <li>If the window shows more than 1000 m of the plan, or lies outside the crop region,
+                                    the crop region or the visible elements are used instead.</li>
                                 <li>If the default 3D view has a view template that controls visibility, scope boxes
                                     stay as the template sets them.</li>
                                 <li>A locked 3D view keeps its camera.</li>
